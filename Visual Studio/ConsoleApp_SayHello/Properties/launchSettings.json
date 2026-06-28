@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "ConsoleApp_SayHello": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
